@@ -1,5 +1,7 @@
 # API Test Suite — Python, pytest
 
+![API Tests](https://github.com/YuungBuda/api-test-automation/actions/workflows/tests.yml/badge.svg)
+
 Functional, authentication and security tests for a REST API, written in
 **Python** with **pytest** and **requests**.
 
